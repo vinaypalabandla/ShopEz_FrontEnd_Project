@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEZ - Products</title>
+
+  <!-- Bootstrap CSS -->
+<!-- NEW (Local) -->
+<link rel="stylesheet" href="lib/bootstrap/bootstrap.min.css">
+  <!-- Our Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <div class="container mt-4">
+
+    <h2> All Products</h2>
+
+    <!-- Category Filter Buttons -->
+    <div id="filterButtons" class="mb-3"></div>
+ 
+
+    <!-- Products will load here -->
+    <div class="row" id="productList">
+
+      <!-- Loading message -->
+      <div class="text-center py-5">
+        <div class="spinner-border text-primary" role="status"></div>
+        <p class="mt-2 text-muted">Loading products...</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ShopEZ. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+<script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+<script src="lib/jquery/jquery.min.js"></script>
+  <!-- Our JS Files -->
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+
+</body>
+</html>

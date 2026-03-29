@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEZ - Home</title>
+
+  <!-- Bootstrap CSS CDN LINKS-->
+  <link rel="stylesheet"  href="lib/bootstrap/bootstrap.min.css">
+ 
+  <!-- Our Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <!-- HERO BANNER -->
+  <div class="bg-info text-dark text-center py-3">
+    <h3>WelCome To ShopEZ</h3>
+    <h1> Stay Cool This Summer!</h1>
+    <p class="lead">Best deals on ACs and Air Coolers</p>
+    <a href="products.html" class="btn btn-light btn-lg mt-2">
+      Shop Now
+    </a>
+  </div>
+
+  <!-- ===== FEATURED PRODUCTS ===== -->
+  <div class="container mt-4">
+
+    <h2>Featured Products</h2>
+
+    <!-- Featured Images Section -->
+    <div class="row mb-4">
+
+ <div class="col-md-3 text-center">
+        <img src="images/img3.jpg" class="img-fluid rounded mb-2">
+        <p>Top AC LG</p>
+      </div>
+     
+      <div class="col-md-3 text-center">
+        <img src="images/imgf5.jpg" class="img-fluid rounded mb-2">
+        <p>Apple Air 15</p>
+      </div>
+
+      <div class="col-md-3 text-center">
+        <img src="images/imgf6.jpg" class="img-fluid rounded mb-2">
+        <p>iPhone 16pro </p>
+      </div>
+      <div class="col-md-3 text-center">
+        <img src="images/imgf4.jpg" class="img-fluid rounded mb-2">
+        <p>Apple Laptop</p>
+      </div>
+
+    </div>
+
+    <!-- Category Filter Buttons -->
+    <div id="filterButtons" class="mb-3"></div>
+
+    <!-- Products will load here -->
+    <div class="row" id="productList">
+
+      <div class="text-center py-5">
+        <div class="spinner-border text-primary"></div>
+        <p class="mt-2 text-muted">Loading products...</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 ShopEZ. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+<script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+
+<script src="lib/jquery/jquery.min.js"></script>
+
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/products.js"></script>
+
+</body>
+</html>

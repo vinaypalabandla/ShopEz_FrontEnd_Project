@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEZ - Cart</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="lib/bootstrap/bootstrap.min.css">
+
+  <!-- Our Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <div class="container mt-4">
+
+    <h2>Your Cart</h2>
+
+    <!-- Cart Table -->
+    <table class="table table-bordered table-hover">
+
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Quantity</th>
+          <th>Unit Price</th>
+          <th>Total</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="cartItems">
+        <!-- Cart rows load here by cart.js -->
+      </tbody>
+
+    </table>
+
+    <!-- Total Price Box -->
+    <div class="total-box text-end">
+      <h4>Grand Total : ₹ <span id="total">0</span></h4>
+      <p class="text-muted small">* Inclusive of all taxes</p>
+
+      <!-- Checkout Button -->
+      <a href="checkout.html" id="checkoutBtn" class="btn btn-success btn-lg">
+         Proceed to Checkout
+      </a>
+
+      <!-- Continue Shopping -->
+      <a href="products.html" class="btn btn-outline-primary btn-lg ms-2">
+         Continue Shopping
+      </a>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ShopEZ. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+ <script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+  <script src="lib/jquery/jquery.min.js"></script>
+  <!-- Our JS Files -->
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+
+</body>
+</html>

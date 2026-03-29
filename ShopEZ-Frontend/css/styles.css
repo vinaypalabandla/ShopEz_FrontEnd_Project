@@ -1,0 +1,114 @@
+/* =============================================
+   styles.css - ShopEZ Custom Styles
+   ============================================= */
+
+/* -- Page Background -- */
+body {
+  background-color: #f0f4f8;
+  font-family: Arial, sans-serif;
+  padding-bottom: 60px;
+}
+
+/* -- Navbar Logo -- */
+.navbar-brand {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* -- Page Heading -- */
+h2 {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* -- Product Card -- */
+.card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  transition: 0.3s;
+  background-color: #fff;
+}
+
+/* -- Card Hover Effect -- */
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* -- Product Card Image -- */
+.card-img-top {
+  height: 200px;
+  object-fit: contain;   /* shows full image without cropping */
+  padding: 10px;
+  background-color: #f9f9f9;
+}
+
+/* -- Product Name -- */
+.card-title {
+  font-size: 15px;
+  font-weight: bold;
+  color: #222;
+}
+
+/* -- Product Price -- */
+.product-price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #0d6efd;
+}
+
+
+/* -- Buttons -- */
+.btn {
+  margin-right: 5px;
+  margin-top: 5px;
+}
+
+/* -- Cart Table -- */
+.table th {
+  background-color: #0d6efd;
+  color: white;
+}
+
+/* -- Cart Total Box -- */
+.total-box {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+/* -- Category Filter Buttons -- */
+.filter-btn {
+  margin-right: 8px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+}
+/*feture products*/
+img:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+/* -- Product Detail Image -- */
+#productImage {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+/* -- Footer -- */
+footer {
+  background-color: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}

@@ -1,0 +1,129 @@
+[
+ {
+  "id":1,
+  "name":"Whirlpool 2025 Model 1.5 Ton * Star Inverter AC",
+  "description":"High performance AC cooler",
+  "price":60000,
+  "category": "AC",
+  "image":"images/img1.png"
+ },
+ {
+  "id":2,
+  "name":"Blue Star Air Condintoner 2.5 Ton Ac 2026  Model",
+  "description":"Latest AC With Inverter ",
+  "price":25000,
+  "category": "AC",
+  "image":"images/img2.jpg"
+ },
+ {
+  "id":3,
+  "name":"Voltus 1.4 Ton AC",
+  "description":"3 Star Split Inverter 4-IN-1 Adjustable Mode | Energy Efficient | High Ambie...",
+  "price":45000,
+  "category": "AC",
+  "image":"images/img3.jpg"
+ },
+{
+  "id":4,
+  "name":"Godrej 2025 Model 1.5 Ton 3 Star Split Inverter AI Powered",
+  "description":"5-In-1 Convertible, Heavy Duty Cooling At..",
+  "price":29490,
+  "category": "AC",
+  "image":"images/img4.png"
+ },
+ {
+  "id":5,
+  "name":"LG 2026 Model 1.5 ton 3 star Split Smart Inverter Fatser Cooling and Energy Saving",
+  "description":"AI Convertible 6-i.. 1 year  Comprehensive warrenty on Product",
+  "price":35990,
+  "category": "AC",
+  "image":"images/img5.png"
+ },
+ {
+  "id":6,
+  "name":"Haier 2025 Model 1 Ton 3 Star ",
+  "description":"Split Dual Inverter Intelli-Convertible 7 in 1 ConvertibleHD Filter",
+  "price":41290,
+  "category": "AC",
+  "image":"images/img6.jpg"
+ },
+{
+  "id":7,
+  "name":"Whirlpool 2025 Model 5 Star Inverter Cooler",
+  "description":"High performance AI cooler",
+  "price":7899,
+  "category": "Cooler",
+  "image":"images/img7.jpg"
+ },
+ {
+  "id":8,
+  "name":"Samsung 34 L cooler Air Condintoner 2026  Model",
+  "description":"It is the best top  rated cooler, Energy Saver ",
+  "price":10999,
+  "category": "Cooler",
+  "image":"images/img8.jpg"
+ },
+ {
+  "id":9,
+  "name":"Voltus 55L Desert  Air Cooler",
+  "description":" Latest Coolers from top brands 5 star",
+  "price":7449,
+   "category": "Cooler",
+  "image":"images/img9.jpg"
+ },
+{
+  "id":10,
+  "name":"Voltas 90 L Desert Air Cooler Victor 90 DX",
+  "description":"High performance AI cooler",
+  "price":9399,
+    "category": "Cooler",
+  "image":"images/img10.jpg"
+ },
+ {
+  "id":11,
+  "name":"HAVELLS 43 L ",
+  "description":"HAVELLS 43 L Room/Personal Air Cooler White, Grey, KoolPulse 43L ",
+  "price":6999,
+    "category": "Cooler",
+  "image":"images/img11.jpg"
+ },
+ {
+  "id":12,
+  "name":"Hindware Smart Appliances 45 L Room/Personal Air Cooler",
+  "description":" Latest Coolers from top brands 4-Star KENO",
+  "price":5199,
+    "category": "Cooler",
+  "image":"images/img12.jpg"
+ },
+ {
+  "id":13,
+  "name":"Dell Inspire ",
+  "description":"Dell new version  with Ai inetgrated finger print",
+  "price":79999,
+    "category": "Laptop",
+  "image":"images/imgf1.png"
+ },
+ {
+  "id":14,
+  "name":"Apple 17 pro max ",
+  "description":"Apple 17 pro Latest version",
+  "price":69999,
+  "category": "iPhone",
+  "image":"images/imgf2.jpg"
+ },
+ {
+  "id":15,
+  "name":"Apple Air15 ",
+  "description":"Apple Air Pod New latest version ",
+  "price":15000,
+  "category": "Tab",
+  "image":"images/imgf3.jpg"
+ },{
+  "id":16,
+  "name":"Lemovo ",
+  "description":"Lenavo Ai Thin intel core ",
+  "price":62000,
+  "category": "Laptop",
+  "image":"images/imgf4.jpg"
+ }
+]

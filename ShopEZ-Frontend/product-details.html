@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEZ - Product Details</title>
+
+  <!-- Bootstrap CSS -->
+<link rel="stylesheet" href="lib/bootstrap/bootstrap.min.css">
+  <!-- Our Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <div class="container mt-4">
+
+    <!-- Back Button -->
+    <a href="products.html" class="btn btn-outline-secondary mb-3">
+       Back to Products
+    </a>
+
+    <!-- Product details will load here -->
+    <div class="row" id="productDetail">
+
+      <!-- Left side: Image -->
+      <div class="col-md-5 text-center">
+        <img id="productImage" src="" alt="" class="img-fluid">
+      </div>
+
+      <!-- Right side: Info -->
+      <div class="col-md-7">
+
+        <!-- Category Badge -->
+        <span class="badge bg-info text-dark mb-2" id="productCategory"></span>
+     
+        <!-- Product Name -->
+        <h2 id="productName" class="mt-1"></h2>
+
+        <!-- Description -->
+        <p class="text-muted" id="productDescription"></p>
+
+        <!-- Price -->
+        <h3 id="productPrice" class="product-price"></h3>
+
+        <hr>
+
+        <!-- Quantity -->
+        <div class="mb-3">
+          <label class="form-label fw-bold">Quantity:</label>
+          <input type="number" id="detailQty"  class="form-control" style="width:100px;" value="1" min="1">
+        </div>
+
+        <!-- Add to Cart Button -->
+        <button id="addCartBtn" class="btn btn-success btn-lg">
+           Add to Cart
+        </button>
+
+        <a href="cart.html" class="btn btn-outline-primary btn-lg ms-2">
+          View Cart
+        </a>
+
+        <hr>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ShopEZ. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+ <script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+<script src="lib/jquery/jquery.min.js"></script>
+
+  <!-- Our JS Files -->
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/product-details.js"></script>
+
+</body>
+</html>

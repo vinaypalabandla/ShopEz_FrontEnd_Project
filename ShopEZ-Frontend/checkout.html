@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEZ - Checkout</title>
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="lib/bootstrap/bootstrap.min.css">
+
+  <!-- Our Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <div class="container mt-4">
+
+    <h2>Checkout</h2>
+
+    <div class="row">
+
+      <!-- ===== CHECKOUT FORM ===== -->
+      <div class="col-md-7">
+
+        <div class="card p-4">
+
+          <h5 class="mb-3"> Enter Your Details</h5>
+
+          <form id="checkoutForm">
+
+            <!-- Name -->
+            <div class="mb-3">
+              <label class="form-label fw-bold">Full Name *</label>
+              <input type="text" class="form-control" placeholder="Enter your full name" required>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label class="form-label fw-bold">Email Address *</label>
+              <input type="email" class="form-control" placeholder="Enter your email"  required>
+            </div>
+
+            <!-- Phone -->
+            <div class="mb-3">
+              <label class="form-label fw-bold">Phone Number</label>
+              <input type="tel" class="form-control"   placeholder="Enter your phone number">
+            </div>
+
+            <!-- Address -->
+            <div class="mb-3">
+              <label class="form-label fw-bold">Delivery Address *</label>
+              <textarea class="form-control" rows="3" placeholder="Enter your full address"  required></textarea>
+            </div>
+
+            <!-- City and PIN -->
+            <div class="row">
+              <div class="col-md-6 mb-3">
+                <label class="form-label fw-bold">City *</label>
+                <input type="text" class="form-control" placeholder="City"  required>
+              </div>
+              <div class="col-md-6 mb-3">
+                <label class="form-label fw-bold">PIN Code *</label>
+                <input type="text" class="form-control"   placeholder="6-digit PIN"  maxlength="6"  required>
+              </div>
+            </div>
+
+            <hr>
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-success btn-lg w-100">
+              Place Order
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+      <!-- ===== RIGHT: ORDER SUMMARY ===== -->
+      <div class="col-md-5">
+
+        <div class="card p-4">
+
+          <h5 class="mb-3">Order Summary</h5>
+
+          <!-- Order items load here -->
+          <div id="orderItems"></div>
+
+          <hr>
+
+          <!-- Grand Total -->
+          <div class="d-flex justify-content-between">
+            <h5>Grand Total :</h5>
+            <h5 class="text-primary">₹ <span id="orderTotal">0</span></h5>
+          </div>
+
+          <p class="text-muted small mt-2">
+             Free delivery included <br>
+            30-day easy return policy
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 ShopEZ. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+<script src="lib/bootstrap/bootstrap.bundle.min.js"></script>
+  <!-- jQuery -->
+<script src="lib/jquery/jquery.min.js"></script>
+
+  <!-- Our JS Files -->
+  <script src="js/common.js"></script>
+  <script src="js/checkout.js"></script>
+
+</body>
+</html>
